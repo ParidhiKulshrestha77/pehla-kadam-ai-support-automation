@@ -125,6 +125,7 @@ Potential improvements:
 - `reply_policy.txt` — Supplied support policy.
 - `pehla_kadam_triage.py` — Reusable Python automation script.
 - `pehla_kadam_support_triage.xlsx` — Classified spreadsheet.
+- Pehla Kadam _ AI Support Inbox Automation.xlsx-Output
 - `pehla_kadam_support_triage.csv` — CSV output.
 - `prompts_and_method.txt` — Classification methodology and prompt disclosure.
 - `README.md` — Project documentation.
